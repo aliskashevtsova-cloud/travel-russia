@@ -1,0 +1,24 @@
+.gallery {
+  box-sizing: border-box;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 92px 48px 0;
+}
+
+@media screen and (max-width: 1279px) {
+  .gallery {
+    padding-top: 64px;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .gallery {
+    padding: 56px 24px 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .gallery {
+    padding: 40px 16px 0;
+  }
+}

@@ -1,0 +1,10 @@
+.place__source {
+  grid-area: source;
+  align-self: end;
+}
+
+@media screen and (max-width: 767px) {
+  .place__source {
+    padding: 0 16px;
+  }
+}

@@ -1,0 +1,12 @@
+.about__text {
+  max-width: 690px;
+  margin: 36px 0 0;
+  font-size: 16px;
+  line-height: 1.625;
+}
+
+@media screen and (max-width: 767px) {
+  .about__text {
+    margin-top: 30px;
+  }
+}

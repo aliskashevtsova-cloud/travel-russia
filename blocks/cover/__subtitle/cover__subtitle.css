@@ -1,0 +1,14 @@
+.cover__subtitle {
+  max-width: 380px;
+  margin: 28px auto 0;
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+@media screen and (max-width: 767px) {
+  .cover__subtitle {
+    max-width: 290px;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+}

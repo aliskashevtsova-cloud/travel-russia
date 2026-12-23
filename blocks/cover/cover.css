@@ -1,0 +1,18 @@
+.cover {
+  box-sizing: border-box;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 92px 48px 0;
+}
+
+@media screen and (max-width: 1279px) {
+  .cover {
+    padding: 80px 0 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .cover {
+    padding-top: 48px;
+  }
+}
