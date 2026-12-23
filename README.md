@@ -19,4 +19,4 @@
 
 ## Ссылка на проект
 
-[Открыть на GitHub Pages](https://USERNAME.github.io/REPOSITORY/)
+[Открыть на GitHub Pages](https://aliskashevtsova-cloud.github.io/travel-russia/)
